@@ -1,0 +1,19 @@
+Petdex source repository
+https://github.com/crafter-station/petdex
+
+Petdex CLI docs and pet package description
+https://petdex.dev/docs
+
+Public catalog query used for the deliverable; commercial=1 narrows to works whose declared license permits commercial use
+https://petdex.dev/api/pets/search?sort=alpha&commercial=1&limit=60&includeMeta=1
+
+Petdex canonical animation states, atlas rows, frame counts, and total animation durations
+https://github.com/crafter-station/petdex/blob/main/src/lib/pet-states.ts
+
+Petdex canonical atlas dimensions and 8-column v1/v2 layouts
+https://github.com/crafter-station/petdex/blob/main/src/lib/sprite-atlas.ts
+
+Petdex creator-art license model and restrictions for derivative use
+https://github.com/crafter-station/petdex/blob/main/docs/adr/0002-pet-pack-v3-game-ready-contract.md
+
+User-provided DSh-Go author guide is included in the project archive at docs/dsh-go-pack-author-guide.md.
